@@ -46,6 +46,18 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | `radiflow` | Radiflow iSID | APPROVE (réserve) | Sentinel (Radiflow) |
 | `cynerio` | Cynerio | APPROVE (réserve) | Sentinel (Cynerio) |
 
+Lot 4 ([décision Go / No-Go détaillée](docs/lot4-go-no-go.md)) :
+
+| Package | Produit | Décision | Preuve de demande |
+|---|---|---|---|
+| `human_security` | HUMAN Security (ex-PerimeterX) | APPROVE | Datadog perimeterx ; Google SecOps ; export documenté vers Splunk/Sumo, pas Elastic |
+| `noname_security` | Noname API Security | APPROVE | Sentinel : NonameSecurity ; Google SecOps |
+| `api42crunch` | 42Crunch API Protection | APPROVE | Sentinel : 42Crunch API Protection |
+| `salt_security` | Salt Security | APPROVE | Google SecOps SALT_SECURITY |
+| `trellix_ips` | McAfee NSP / Trellix IPS | APPROVE | Sentinel : McAfee Network Security Platform ; Google SecOps MCAFEE_NSP |
+| `cilium_hubble` | Cilium Hubble | HOLD | Preuve de demande à trouver ; recouvrement possible avec cilium/tetragon |
+| `bitglass` | Bitglass (Forcepoint) | HOLD | Sentinel : Bitglass ; produit intégré à Forcepoint ONE, à confirmer |
+
 ## Autres familles
 
 - [elastic-identity-integrations](https://github.com/zmour/elastic-identity-integrations) : les sources d'identité, d'IAM et de PAM
