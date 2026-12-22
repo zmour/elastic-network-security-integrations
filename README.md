@@ -30,7 +30,7 @@ Le workflow *test-package* (Actions → Run workflow) lance les tests `elastic-p
 | `fortinet_fortianalyzer` | Fortinet FortiAnalyzer | Receive logs forwarded by FortiAnalyzer (FortiGate, FortiMail, FortiWeb, FortiProxy) over syslog with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23183](https://github.com/elastic/integrations/pull/23183) |
 | `twingate` | Twingate | Collect Twingate network access events, audit logs and DNS filtering logs synced to Amazon S3 with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23193](https://github.com/elastic/integrations/pull/23193) |
 | `authentic8_silo` | Authentic8 Silo | Collect Authentic8 Silo logs (sign-ins, browsing, downloads, uploads, admin audit) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23179](https://github.com/elastic/integrations/pull/23179) |
-| `illumio_core` | Illumio Core | Receive Illumio Core (PCE) audit events in JSON over syslog with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | — (pas encore soumise) |
+| `illumio_core` | Illumio Core | Receive Illumio Core (PCE) audit events in JSON over syslog with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23348](https://github.com/elastic/integrations/pull/23348) |
 
 ## À venir
 
